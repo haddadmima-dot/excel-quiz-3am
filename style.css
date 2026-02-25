@@ -1,0 +1,53 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.game-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px;
+    border: 2px solid #764ba2;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+button:hover { background: #f0ebff; }
+
+.correct { background-color: #2ecc71 !important; color: white; border-color: #27ae60; }
+.wrong { background-color: #e74c3c !important; color: white; border-color: #c0392b; }
+
+#next-btn {
+    margin-top: 20px;
+    background: #764ba2;
+    color: white;
+    width: 100%;
+}
+
+.hidden { display: none; }
+
+#score { font-weight: bold; color: #764ba2; }
